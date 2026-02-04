@@ -59,7 +59,7 @@ Support provides access and priority triage, not guaranteed response times or fe
 
 ### Here are the links to patreon & discord.
 ### **[Patreon](https://www.patreon.com/cw/PanosAnastasiou)**
-### **[Discord](https://discord.gg/YkaMRJbRjk)**
+### **[Discord](https://discord.gg/zbFqW6WPxk)**
 
 ---
 
