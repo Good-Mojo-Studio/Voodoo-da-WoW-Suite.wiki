@@ -28,3 +28,8 @@ Then in the addon menu enable: **VDW**, **VDWS**, **VDWS_Options**, and all the 
 When you logged in the game you can enter in the configuration with two ways.
 1. With the slash command /vdws
 2. With the minimap addon button (the small Blizzard button near the minimap)
+
+---
+
+### Full Change Log
+https://github.com/Good-Mojo-Studio/Voodoo-da-WoW-Suite/wiki/Full-Change-Log
