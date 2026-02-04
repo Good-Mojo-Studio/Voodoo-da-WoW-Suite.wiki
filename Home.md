@@ -1,1 +1,1 @@
-Welcome to the Voodoo-da-WoW-Suite wiki!
+Welcome to the Voodoo da WoW Suite wiki!
