@@ -1,3 +1,12 @@
+### Version: 1.01.02
+- Some minor changes over the UI of options.
+- Now you choose the color of the errors and warnings for the Error Frame.
+- New background for the Chat Frame.
+- More fonts sizes for the Looty Frame, Error Frame and FPS Frame.
+- FPS Frame background removed; it was too "noisy".
+
+---
+
 ### Version: 1.01.01
 - .toc files have been updated; Addon works with version: 12.0.1.
 - Some minor changes over the UI of options.
