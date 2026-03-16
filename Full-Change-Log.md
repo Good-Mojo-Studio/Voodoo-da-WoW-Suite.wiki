@@ -1,3 +1,11 @@
+### Version: 1.01.03
+- Bug has been exterminated; FPS frame will stay at its place
+   - when you change spec
+   - when you join a queue
+   - when you lvl up.
+
+---
+
 ### Version: 1.01.02
 - Some minor changes over the UI of options.
 - Now you choose the color of the errors and warnings for the Error Frame.
